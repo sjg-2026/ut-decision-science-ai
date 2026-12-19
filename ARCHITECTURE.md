@@ -26,7 +26,7 @@ Single-file static site. No build pipeline.
 4. § 01 Program Overview *(collapsed by default)*
 5. § 02 The Learning Arc — 6 module cards *(collapsed by default)*
 6. § 03 Faculty *(collapsed by default)*
-7. § 04 Seth's Detailed Session Notes — 10 lecture cards *(open by default)*
+7. § 04 Detailed Session Notes — 10 lecture cards *(open by default)*
 8. § 05 What I Can Apply Monday — 10 numbered takeaways *(collapsed)*
 9. § 06 Cohort Ratings *(collapsed)*
 10. § 07 What Past Attendees Said *(collapsed)*
